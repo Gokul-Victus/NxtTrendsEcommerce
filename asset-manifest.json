@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/NxtTrendsEcommerce/static/css/main.b79326fd.css",
-    "main.js": "/NxtTrendsEcommerce/static/js/main.68cee241.js",
+    "main.js": "/NxtTrendsEcommerce/static/js/main.8b4f2cb5.js",
     "static/js/453.675a189f.chunk.js": "/NxtTrendsEcommerce/static/js/453.675a189f.chunk.js",
     "index.html": "/NxtTrendsEcommerce/index.html",
     "main.b79326fd.css.map": "/NxtTrendsEcommerce/static/css/main.b79326fd.css.map",
-    "main.68cee241.js.map": "/NxtTrendsEcommerce/static/js/main.68cee241.js.map",
+    "main.8b4f2cb5.js.map": "/NxtTrendsEcommerce/static/js/main.8b4f2cb5.js.map",
     "453.675a189f.chunk.js.map": "/NxtTrendsEcommerce/static/js/453.675a189f.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.b79326fd.css",
-    "static/js/main.68cee241.js"
+    "static/js/main.8b4f2cb5.js"
   ]
 }
